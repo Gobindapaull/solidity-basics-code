@@ -1,0 +1,4 @@
+- npm init -y
+- npm install solc
+- npx solcjs --version
+- node compile.js
